@@ -31,7 +31,7 @@ This sub section is where all the information for the KoffeeCreations.cc standal
 * D0 - Serial TX 
 * D1 - Serial RX
 * D2 - 1st Gear LED
-* D2 - Solenoid A Output
+* D3 - Solenoid A Output
 * D4 - Solenoid B Output
 * D5 - Lockup Output
 * D6 - Pressure Control Ouput
