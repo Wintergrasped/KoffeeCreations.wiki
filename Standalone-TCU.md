@@ -1,1 +1,28 @@
 This sub section is where all the information for the KoffeeCreations.cc standalone TCU will be here you will find pinouts along with technical data and setup information. If you notice anything incorrect or missing please contact us and we will be sure to correct
+
+# Wiring:
+## Connector Pinout:
+1. GND
+2. Pressure Adjust Input
+3. Pressure Control Output
+4. Manual Lockup Input
+5. Lockup Output
+6. Manual Up shift Input
+7. Solenoid A Output
+8. Manual Down Shift Input
+9. Solenoid B Output
+10. Transmission Temp Sensor Input
+11. GND
+12. Serial RX
+13. Serial TX
+14. Differential Temperature Input
+15. Warning LED Output
+16. 12V Input
+17. 5v Output / Input
+18. Shift Mode 2 Enable
+19. Shift Mode 1 Enable
+20. Coolant Temperature Input
+21. Throttle Position Sensor Input
+22. Tach Signal Input
+23. GND
+
