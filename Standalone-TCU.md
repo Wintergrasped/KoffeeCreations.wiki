@@ -27,12 +27,14 @@ This sub section is where all the information for the KoffeeCreations.cc standal
 23. GND
 
 ## Arduino Pinmap:
-* D1 - Serial TX 
-* D2 - Serial RX
-* D3 - 1st Gear LED
-* D4 - Solenoid A Output
-* D5 - Solenoid B Output
-* D6 - Lockup Output
+
+* D0 - Serial TX 
+* D1 - Serial RX
+* D2 - 1st Gear LED
+* D2 - Solenoid A Output
+* D4 - Solenoid B Output
+* D5 - Lockup Output
+* D6 - Pressure Control Ouput
 * D7 - Manual Lockup input
 * D8 - Manual Up shift Input
 * D9 - Manual Down shift Input
@@ -40,6 +42,7 @@ This sub section is where all the information for the KoffeeCreations.cc standal
 * D11 - 3rd Gear LED
 * D12 - 4th Gear LED
 * D13 - Tach Input
+
 
 * A0 - Warning LED Output
 * A1 - Differential Temperature Input
