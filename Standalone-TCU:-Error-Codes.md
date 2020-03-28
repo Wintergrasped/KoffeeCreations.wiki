@@ -1,4 +1,4 @@
-If your Standalone TCU is flashing one or multiple of the Gear LEDs if is displaying an Error code the Error codes are listed below.
+If your Standalone TCU is flashing one or multiple of the Gear LEDs it is displaying an Error code the Error codes are listed below.
 
 ## Codes:
 * **11** - Your base shift down RPM is set same as or higher then your base shift up RPM.
