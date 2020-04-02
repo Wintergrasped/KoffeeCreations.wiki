@@ -21,7 +21,7 @@ This page contains all the documentation relating to the KoffeeCreations Univers
 17. D7
 18. D6
 19. D5
-20. D4
+20. D4 (2 Step Activated by grounding this pin)
 21. D3
 22. D2
 23. GND
