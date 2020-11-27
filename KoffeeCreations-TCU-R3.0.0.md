@@ -5,35 +5,37 @@ This page contains the setup, installation and operation of the KoffeeCreations 
 Start by connecting your Controller to your computer and loading the latest TransControlV3_FirmwareV2.ino contained in the /Firmware/Developent/TCU/ directory of this repository into your Arduino IDE (Or Arduino Create). In the Upper section of the code you will find your basic settings along with a breif description of what that setting controls here we will break down these basic settings.
 
 ### Basic Settings
-You should be looking at a section of code that looks like the below code snippet
-`/*######################################*/
-/*########### Basic Settings ###########*/
-/*######################################*/
+Lets go over the basic settings available and their default values.
 
-const int cylinders = 8;                //Number of cylinders used for Tach Signal calibration.
-const int vssteeth = 40;                //Number of teeth on VSS ring (40 for 4L60 and 4L80)
+* **cylinders = 8** - This is the number of cylinders in your application this number is used to properly interpet your engine tach signal you tach signal should pulse exactly half the number of cylinders per revolution (4 pulses per rev on typical V8)
 
-const double USRPM = 3200;              //What RPM is our base upshift?
-const double DSRPM = 1200;              //What RPM is our base downshift?
+* **vssteeth = 40** - This is the number of teeth on your VSS ring if using the internal speed sensor on your 4L60E or 4L80E the default value is correct  however if you are using a wheel speed sensor please change this too match your setup.
 
-const int HUSRPM = 5100;                //What RPM do we UpShift at when in "SportMode"
-const int HDSRPM = 3200;                //What RPM do we DownShift at when in "SportMode"
+* **USRPM = 3200** - This is the RPM we Up shift under normal circumstances before other factors come into play.
+* **DSRPM = 1200** - This is the RPM we Down shift under normal circumstances.
 
-const int HSTSPEED = 20;                 //Speed we shift into 1st (In SportMode)(Only If using SpeedMode or if we Lose Tach Signal)(Downshift ONLY)
-const int HNDSPEED = 30;                 //Speed we shift into 2nd (In SportMode)(Only If using SpeedMode or if we Lose Tach Signal)
-const int HRDSPEED = 50;                 //Speed we shift into 3rd (In SportMode)(Only If using SpeedMode or if we Lose Tach Signal)
-const int HTHSPEED = 60;                 //Speed we shift into 4th (In SportMode)(Only If using SpeedMode or if we Lose Tach Signal)
+* **HUSRPM = 5100** - This is our Up shift RPM when our Wide Open Throttle and OR "Sport Mode" switch is engaged.
+* **HDSRPM = 3200** - This is our Down shift RPM when our Wide Open Throttle and OR "Sport Mode" switch is engaged.
 
-const int STSPEED = 10;                 //Speed we shift into 1st (Only If using SpeedMode or if we Lose Tach Signal)(Downshift ONLY)
-const int NDSPEED = 20;                 //Speed we shift into 2nd (Only If using SpeedMode or if we Lose Tach Signal)
-const int RDSPEED = 30;                 //Speed we shift into 3rd (Only If using SpeedMode or if we Lose Tach Signal)
-const int THSPEED = 50;                 //Speed we shift into 4th (Only If using SpeedMode or if we Lose Tach Signal)
+* **HSTSPEED = 20** - This is the Vehicle Speed we shift into 1st when our Wide Open Throttle and OR "Sport Mode" switch is engaged and we have no tach signal.
+* **HNDSPEED = 30** - This is the Vehicle Speed we shift into 2nd when our Wide Open Throttle and OR "Sport Mode" switch is engaged and we have no tach signal.
+* **HRDSPEED = 50** - This is the Vehicle Speed we shift into 3rd when our Wide Open Throttle and OR "Sport Mode" switch is engaged and we have no tach signal.
+* **HTHSPEED = 60** - This is the Vehicle Speed we shift into 4th when our Wide Open Throttle and OR "Sport Mode" switch is engaged and we have no tach signal.
 
-const double basePressure = 0.22;       //Base shift pressure range 0-0.5 (Inverted) 0 being full hard (Line pressure) 0.5 being full soft (50% line pressure)
+* **STSPEED = 10** - This is the speed we shift into 1st under normal circumstances if we do not have a tach signal.
+* **NDSPEED = 20** - This is the speed we shift into 2nd under normal circumstances if we do not have a tach signal.
+* **RDSPEED = 30** - This is the speed we shift into 3rd under normal circumstances if we do not have a tach signal.
+* **THSPEED = 50** - This is the speed we shift into 4th under normal circumstances if we do not have a tach signal.
 
-const int tcCurve = 100;                //How fast do we engage and disengage the TC Lockup Clutch (Lower is faster)
-const double rgear = 4.10;              //What is our Rear end gear?
-const int trpm = 747;                   //How many tire revolutions per mile? (You can find a chart online for this.)
+* **basePressure = 0.22** - This sets our base shift pressures this setting uses a range of 0 - 0.5 in an inverted rang so 0 is full hard shifts (Full Line pressure on gear changes) and 0.5 is full soft shifts this setting will have to be tuned to your setup.
 
-const int Mdelay = 500;                 //delay in Milliseconds between Manual mode shifts (Prevents double shifts)
-`
+* **tcCurve = 100** - This sets how fast we engage our torque converter clutch when in overdrive. low numbers are a faster engagement high numbers are a slower engagment. Setting this number too high can result in Torque Converter Clutch damage. If you have a Pre-2002 Transmission please set this too 0 unless you have a carbon clutch Torque Converter from a later transmission as the early Torque Converter clutches where not intended to slip
+
+* **rgear = 4.10** - This is used in our Vehicle speed calculations if using a the internal speed sensor or using a driveshaft speed sensor if you are using a wheel speed sensor please set this value to 1.
+
+* **trpm = 747** - This is used for fine tuning our Vehicle Speed calculations set this to match your specific tire size Revolutions Per Mile.
+
+* **Mdelay = 500** - This is how long in Milliseconds we must wait between manual mode shifts this prevents double shifts from holding the shift button too long.
+
+
+
