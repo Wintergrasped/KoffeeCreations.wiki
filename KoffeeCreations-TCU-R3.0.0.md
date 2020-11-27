@@ -48,7 +48,7 @@ There is no official connector for this version of the Controller provides solde
 
 You will need to refrence a Pinout for your transmission for 4L60E and 4L80E the pinout can be found [Here](https://static-resources.imageservice.cloud/5071392/4l80e-high-rpms-the-1947-present-chevrolet-gmc-truck-message.jpg). 
 
-* **Transmission Pin - Connection:**
+### **Transmission Pin - Connection:**
 * A - Connect to the "A" pin on your Controller.
 * B - Connect to the "B" pin on your controller.
 * C - Connect to switched 12V
@@ -57,7 +57,7 @@ You will need to refrence a Pinout for your transmission for 4L60E and 4L80E the
 * L - NOT USED (Yet)
 * S - Connect to "TCC" pin on your controller.
 
-* **Controller Pin - Connection:**
+### **Controller Pin - Connection:**
 * PRS - Connect to switched ground (Enables Manual Mode when grounded)
 * TPS - Connect to your TPS Signal (MUST be a 0-5V signal)
 * ADJ - Connect to your signal pin of your potentiometer (Optional - Used for on the fly pressure adjustments)
@@ -67,6 +67,8 @@ You will need to refrence a Pinout for your transmission for 4L60E and 4L80E the
 * CLT - Not Yet Used.
 * D2/JP4 - Switched ground (Wide Open Throttle switch / Sport Mode switch)
 
+
+***
 
 **PLEASE NOTE THE VSS AND TACH HEADERS ARE ONLY USED IF YOU HAVE A DSC INSTALLED ON YOUR CONTROLLER!**
 If your controller does not have a DSC installed you may purchase one from WTMtronics.com and install it or just run straight tach signal (Only works on Ground or Negative tach signals such as distributor based ignition systems.) If your controller does not have a DSC and you have a distributor with a Negative tach signal solder a wire to **R1** located near the arduino and connect it to your tach signal. Please solder your wire onto the side of **R1** closest to the LEDs on the controller.
