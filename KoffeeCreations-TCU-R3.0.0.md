@@ -55,17 +55,17 @@ You will need to refrence a Pinout for your transmission for 4L60E and 4L80E the
 * D - Connect to "MODE" pin on your controller
 * E - Connect to switched 12V
 * L - NOT USED (Yet)
-* S - Connect to "TCC" pin on your controller.
+* S - Connect to "TCC" pin on your controller. (Optional)
 
 ### **Controller Pin - Connection:**
-* PRS - Connect to switched ground (Enables Manual Mode when grounded)
-* TPS - Connect to your TPS Signal (MUST be a 0-5V signal)
+* PRS - Connect to switched ground (Enables Manual Mode when grounded) (Optional)
+* TPS - Connect to your TPS Signal (MUST be a 0-5V signal) (Optional)
 * ADJ - Connect to your signal pin of your potentiometer (Optional - Used for on the fly pressure adjustments)
-* UP - Connect to switched ground (Up Shift Button)(Issues Manual Up Shift command when grounded)
-* DOWN - Connect to switched ground (Down Shift Button)(Issues Manual Down Shift Command when grounded)
+* UP - Connect to switched ground (Up Shift Button)(Issues Manual Up Shift command when grounded) (Optional)
+* DOWN - Connect to switched ground (Down Shift Button)(Issues Manual Down Shift Command when grounded) (Optional)
 * GND - Ground Connection
 * CLT - Not Yet Used.
-* D2/JP4 - Switched ground (Wide Open Throttle switch / Sport Mode switch)
+* D2/JP4 - Switched ground (Wide Open Throttle switch / Sport Mode switch) (Optional)
 
 
 ***
