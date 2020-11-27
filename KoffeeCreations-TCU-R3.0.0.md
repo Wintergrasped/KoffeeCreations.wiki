@@ -31,11 +31,19 @@ Lets go over the basic settings available and their default values.
 
 * **tcCurve = 100** - This sets how fast we engage our torque converter clutch when in overdrive. low numbers are a faster engagement high numbers are a slower engagment. Setting this number too high can result in Torque Converter Clutch damage. If you have a Pre-2002 Transmission please set this too 0 unless you have a carbon clutch Torque Converter from a later transmission as the early Torque Converter clutches where not intended to slip
 
-* **rgear = 4.10** - This is used in our Vehicle speed calculations if using a the internal speed sensor or using a driveshaft speed sensor if you are using a wheel speed sensor please set this value to 1.
+* **rgear = 4.10** - This is set to our rear end gear and is used in our Vehicle speed calculations if using a the internal speed sensor or using a driveshaft speed sensor if you are using a wheel speed sensor please set this value to 1.
 
 * **trpm = 747** - This is used for fine tuning our Vehicle Speed calculations set this to match your specific tire size Revolutions Per Mile.
 
 * **Mdelay = 500** - This is how long in Milliseconds we must wait between manual mode shifts this prevents double shifts from holding the shift button too long.
+
+## Installation
+
+Now we will go over getting the controller installed in your vehicle and wired to your transmission.
+
+### Wiring
+There is no official connector for this version of the Controller provides solder points for wires to be soldered onto the controller. These wires are to brought out to the connector or termination of the users choosing.
+
 
 
 
