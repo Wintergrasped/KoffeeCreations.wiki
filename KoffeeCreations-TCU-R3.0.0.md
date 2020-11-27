@@ -6,7 +6,7 @@ Start by connecting your Controller to your computer and loading the latest Tran
 
 ### Basic Settings
 You should be looking at a section of code that looks like the below code snippet
-`/*######################################*/
+``/*######################################*/
 /*########### Basic Settings ###########*/
 /*######################################*/
 
@@ -36,4 +36,4 @@ const double rgear = 4.10;              //What is our Rear end gear?
 const int trpm = 747;                   //How many tire revolutions per mile? (You can find a chart online for this.)
 
 const int Mdelay = 500;                 //delay in Milliseconds between Manual mode shifts (Prevents double shifts)
-`
+``
